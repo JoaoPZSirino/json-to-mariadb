@@ -9,12 +9,9 @@ def get_connection():
             password="123",
             host="localhost",
             port=3306,
-            database="openalex"
+            database="teste"
         )
         return conn
     except mariadb.Error as e:
         print(f"Erro ao conectar ao MariaDB: {e}")
         sys.exit(1)
-        
-    # Get Cursor
-    cur = conn.cursor()

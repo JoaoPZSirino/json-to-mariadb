@@ -1,6 +1,5 @@
 import requests
 import json
-from db import get_connection
 
 def main():
     url = "https://jsonplaceholder.typicode.com/users"
